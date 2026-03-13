@@ -1,0 +1,139 @@
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0d1117; 
+    color: #c9d1d9; 
+    margin: 0;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.window-container {
+    width: 100%;
+    max-width: 500px;
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+.window-header,
+.url-bar {
+    display: none;
+}
+
+.content {
+    padding: 30px;
+}
+
+.contacts-list {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    height: 280px;
+    overflow-y: auto;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.contacts-list::-webkit-scrollbar { width: 8px; }
+.contacts-list::-webkit-scrollbar-track { background: transparent; }
+.contacts-list::-webkit-scrollbar-thumb { background: #30363d; border-radius: 4px; }
+
+.contact-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 15px;
+    background: #161b22;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    color: #c9d1d9;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+
+a.contact-row:hover {
+    background: #1f2428;
+    border-color: #58a6ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(88, 166, 255, 0.1);
+    cursor: pointer;
+}
+
+.contact-row.disabled {
+    opacity: 0.5;
+}
+
+.name { font-weight: 500; width: 55%; }
+.phone { width: 45%; text-align: right; color: #8b949e; }
+
+.actions { margin-top: 10px; }
+
+.inputs-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.inputs-row input {
+    flex: 1;
+    padding: 12px;
+    font-size: 15px;
+    background: #0d1117;
+    border: 1px solid #30363d;
+    color: #c9d1d9;
+    border-radius: 6px;
+    font-family: inherit;
+    transition: border-color 0.2s;
+    outline: none;
+}
+
+.inputs-row input:focus,
+.inputs-row.active-edit input {
+    border-color: #58a6ff;
+    background: #161b22;
+}
+
+.buttons-row, .full-width {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    background: #238636;
+    color: #ffffff;
+    border: 1px solid rgba(240, 246, 252, 0.1);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.btn:hover { background: #2ea043; }
+
+a.cancel,
+button#btnDelete {
+    background: #da3633;
+}
+a.cancel:hover,
+button#btnDelete:hover {
+    background: #b62324;
+}
+
+.btn-block { width: 100%; }
+
+.disabled-btn {
+    opacity: 0.3;
+    cursor: not-allowed;
+    pointer-events: none;
+}

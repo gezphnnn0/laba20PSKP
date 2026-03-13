@@ -1,0 +1,16 @@
+{
+  "name": "contacts-app",
+  "version": "1.0.0",
+  "description": "Contacts app for Heroku deployment",
+  "main": "app.js",
+  "scripts": {
+    "start": "node 20-01.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.3"
+  }
+}
